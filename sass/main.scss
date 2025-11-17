@@ -22,14 +22,16 @@ body {
 	color: $blue900;
 	min-height: 100vh;
 	width: 100%;
+	max-width: 1440px;
+
 }
 
 .wrapper {
 	width: 100%;
-	max-width: 1640px;
+	max-width: 1440px;
 	margin: 0 auto;
 	position: relative;
-	overflow: hidden;
+	overflow-x: hidden;
 }
 
 .header {
@@ -256,18 +258,19 @@ body {
 	}
 }
 
-@media (min-width: 1240px){
+@media (min-width: 1240px) {
 	.hero {
-		
-
 		&__img-desktop {
 			display: block;
-			margin-top: -22rem;
-			margin-right: -40rem;
+			margin-top: -31rem;
+			margin-right: -45rem;
 		}
 	}
 
-	.info__card{
+	.info__card {
 		max-width: 350px;
 	}
 }
+
+
+
